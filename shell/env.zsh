@@ -24,6 +24,9 @@ export HOMEBREW_CASK_OPTS="--appdir=/Applications"
 export HIST_STAMPS="dd.mm.yy"
 export CLICOLOR=1
 
+# Enable uv
+export PATH="$HOME/.local/bin:$PATH"
+
 # Enable source maps in Node.js
 export NODE_OPTIONS="--enable-source-maps --no-warnings=ExperimentalWarning"
 
