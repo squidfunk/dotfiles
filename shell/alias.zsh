@@ -25,7 +25,7 @@ alias ....="cd ../../.."
 alias .....="cd ../../../.."
 
 # Ring the bell and put a badge on Terminal.app when in background
-alias done="tput bel"
+alias bell="tput bel"
 
 # Refresh shell
 alias refresh="fresh && source $HOME/.zshrc && reset"
