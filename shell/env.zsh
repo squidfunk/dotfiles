@@ -24,8 +24,9 @@ export HOMEBREW_CASK_OPTS="--appdir=/Applications"
 export HIST_STAMPS="dd.mm.yy"
 export CLICOLOR=1
 
-# Enable uv
-export PATH="$HOME/.local/bin:$PATH"
+# User-installed tools are also available in non-login interactive shells.
+typeset -U path PATH
+path=("$HOME/.local/bin" $path)
 
 # Enable source maps in Node.js
 export NODE_OPTIONS="--enable-source-maps --no-warnings=ExperimentalWarning"

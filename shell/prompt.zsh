@@ -24,7 +24,7 @@ autoload colors && colors
 # Build git prompt
 git_super_status() {
   precmd_update_git_vars
-  if [ "$GIT_BRANCH" != ":" ]; then
+  if [ -n "$GIT_BRANCH" ] && [ "$GIT_BRANCH" != ":" ]; then
     STATUS="$ZSH_THEME_GIT_PROMPT_PREFIX$ZSH_THEME_GIT_PROMPT_SEPARATOR"
 
     # Color branch name depending on state of repository
@@ -99,7 +99,7 @@ ZSH_THEME_GIT_PROMPT_UNTRACKED="%{…%G%}"
 # Define prompt including git status
 PS1="%{${fg_bold[blue]}%}%n%{${reset_color}%}@%m%{${reset_color}%} "
 # PS1=$PS1'%{${fg_bold[black]}%}$(date +"%b %d %H:%M") '
-PS1=$PS1"%{${fg_bold[black]}%}%2d%{${reset_color}%} "
+PS1=$PS1"%{${fg_bold[black]}%}%2~%{${reset_color}%} "
 PS1=$PS1'$(git_super_status)'
 PS1=$PS1"$ "
 

@@ -20,6 +20,7 @@
 
 # Update fresh and setup shell
 fresh freshshell/fresh bin/fresh --bin
+fresh zprofile --file=$HOME/.zprofile
 fresh zshrc --file=$HOME/.zshrc
 
 # Install zsh extensions

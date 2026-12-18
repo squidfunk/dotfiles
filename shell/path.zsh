@@ -30,7 +30,7 @@ export N_PREFIX=$HOME/.n
 export PATH=$PATH:$N_PREFIX/bin
 
 # Set path for rust
-source "$HOME/.cargo/env"
+[[ ! -f "$HOME/.cargo/env" ]] || source "$HOME/.cargo/env"
 
 # User-level executables
 export PATH="/usr/local/bin:$PATH"
