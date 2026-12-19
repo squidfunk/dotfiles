@@ -25,9 +25,8 @@ export PATH=$PATH:$GOROOT/bin:$GOPATH/bin
 # Set path for python
 export PYTHONPATH=$PYTHONPATH:.
 
-# Set path for n
-export N_PREFIX=$HOME/.n
-export PATH=$PATH:$N_PREFIX/bin
+# Enable fnm
+eval "$(fnm env --use-on-cd --shell zsh)"
 
 # Set path for rust
 [[ ! -f "$HOME/.cargo/env" ]] || source "$HOME/.cargo/env"
