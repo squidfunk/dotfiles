@@ -24,6 +24,9 @@ export HOMEBREW_CASK_OPTS="--appdir=/Applications"
 export HIST_STAMPS="dd.mm.yy"
 export CLICOLOR=1
 
+# Tell Wharf not to open VNC
+export WHARF_HEADLESS=1
+
 # User-installed tools are also available in non-login interactive shells.
 typeset -U path PATH
 path=("$HOME/.local/bin" $path)
